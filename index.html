@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbfaf8">
+<title>Capstone: Plan, Design, Build and Ship an AI App · Pre-Read</title>
+<style>
+:root{--bg:#fbfaf8;--paper:#fff;--ink:#302e2b;--muted:#777168;--line:#e9e4dc;--accent:#b65d3b;--accent-soft:#f7eee9;--shadow:0 2px 8px rgba(48,40,30,.06);}
+*{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.68 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.top{max-width:1040px;margin:auto;padding:22px 26px 0}
+.progress-meta{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:13px;margin-bottom:8px}
+.track{height:5px;background:#eee9e2;border-radius:9px;overflow:hidden}
+.fill{height:100%;width:0;background:var(--accent);transition:width .2s}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+nav a{font-size:13px;line-height:1.3;text-decoration:none;color:#777168;border:1px solid #e5dfd6;background:#fff;border-radius:30px;padding:7px 11px;transition:.15s}
+nav a:hover,nav a.active{border-color:#9baf9e;color:#55745e;background:#fff}
+main{max-width:850px;margin:0 auto;padding:0 22px 70px}
+.hero{padding:28px 0 30px;border-top:1px solid var(--line);margin-bottom:0}
+.eyebrow{color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+h1{font-size:clamp(30px,5vw,42px);line-height:1.13;letter-spacing:-.035em;margin:12px 0 12px}
+.subtitle{font-size:18px;color:var(--muted);max-width:760px;margin:0 0 18px}
+.meta{display:flex;gap:24px;flex-wrap:wrap;color:var(--accent);font-size:13px;font-weight:650}
+section.lesson{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:25px 26px;margin:18px 0;box-shadow:var(--shadow);scroll-margin-top:125px}
+h2{font-size:23px;line-height:1.25;letter-spacing:-.02em;margin:0 0 12px}
+h2 .num{color:var(--accent)}
+p{margin:0 0 13px}
+.lead{font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.tile{border:1px solid var(--line);border-radius:11px;padding:14px 15px;background:#fff}
+.tile h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#81796e;margin:0 0 6px}
+.tile p{font-size:14px;margin:0}
+.callout{border-left:4px solid var(--accent);padding:11px 14px;margin-top:18px;background:#fffdfb;border-radius:0 8px 8px 0}
+.callout strong{display:block;margin-bottom:3px}
+.callout p{margin:0;font-size:14px}
+.kicker{font-size:12px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:18px 0 8px}
+.terms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.term{padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
+.term b{display:block;font-size:14px;margin-bottom:3px}
+.term span{font-size:13px;color:var(--muted)}
+details{border:1px solid var(--line);border-radius:10px;padding:13px 15px;margin:10px 0;background:#fff}
+summary{cursor:pointer;font-weight:650}
+details p{font-size:14px;color:var(--muted);margin:9px 0 0}
+.footer{text-align:center;color:var(--muted);font-size:13px;padding:20px 0 0}
+@media(max-width:620px){.top{padding:16px 16px 0}main{padding:0 14px 45px}section.lesson{padding:20px 17px}.grid,.terms{grid-template-columns:1fr}nav{gap:6px}nav a{font-size:12px;padding:6px 9px}}
+@media print{body{background:#fff}.top nav,.progress-meta,.track{display:none}main{max-width:none;padding:0}section.lesson{break-inside:avoid;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="top">
+ <div class="progress-meta"><span id="progressLabel">0% read</span><span>Class 12 · Pre-Read</span></div>
+ <div class="track"><div class="fill" id="progressFill"></div></div>
+ <nav aria-label="Pre-read sections"><a href="#welcome">Welcome</a><a href="#section-1">What we are building</a><a href="#section-2">Plan: the one-page spec</a><a href="#section-3">Mockups before code</a><a href="#section-4">Frontend with fake data</a><a href="#section-5">Backend: build it, then break it four times</a><a href="#section-6">Connect it and run the security check</a><a href="#section-7">Put it on the internet</a><a href="#section-8">Capstone briefs and rubric</a><a href="#key-terms">Key terms</a><a href="#check-yourself">Check yourself</a></nav>
+</div>
+<main>
+<header class="hero">
+ <div class="eyebrow">AI AND AGENTS · PRE-READ</div>
+ <h1>Capstone: Plan, Design, Build and Ship an AI App</h1>
+ <p class="subtitle">Follow the six stages of building an AI Interview Coach, from a one-page specification to a deployed application.</p>
+ <div class="meta"><span>Class 12</span><span>AI and Agents</span><span>Pre-Read</span><span>112-minute class</span></div>
+</header>
+<section class="lesson" id="welcome">
+ <h2><span class="num">1.</span> Welcome</h2>
+ <p class="lead">The capstone brings the earlier engineering habits into a complete AI application. You will plan an AI Interview Coach, design its screens, build a frontend with fake data, implement a backend, connect the pieces, check security and deploy the app so another person can use it.</p>
+ <div class="callout"><strong>What to keep in mind</strong><p>Build in stages that can be checked independently. Keep the model API key on the server, enforce important rules in the backend, and test failure paths—not only the successful interview.</p></div>
+ <p style="color:var(--muted);font-size:14px;margin-top:15px">This pre-read introduces the ideas and vocabulary you will use in class. The hands-on build and detailed demonstrations happen during the session.</p>
+</section>
+<section class="lesson" id="section-1">
+<h2><span class="num">2.</span> What we are building</h2>
+<div class="kicker">The AI Interview Coach and six stages</div><p class="lead">The application lets a candidate choose a topic and difficulty, answer AI-generated interview questions, receive follow-up questions and eventually get a report. The report includes a score, verdict, strengths and areas to revise. The project is divided into six stages so each part can be checked before moving forward.</p>
+<div class="grid"><div class="tile"><h3>Plan</h3><p>Produce a one-page specification; check that each rule can be tested.</p></div><div class="tile"><h3>Mockups</h3><p>Create three screen designs; check that the user flow makes sense.</p></div><div class="tile"><h3>Frontend</h3><p>Build clickable screens with fake data; check the interaction flow.</p></div><div class="tile"><h3>Backend</h3><p>Build the API and model integration; check that it survives bad model output.</p></div><div class="tile"><h3>Connect</h3><p>Make the screens communicate with the backend; ensure no key is exposed in the browser.</p></div><div class="tile"><h3>Deploy</h3><p>Publish a link and verify that the application works for someone else.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>Mistakes are cheapest to fix during planning and most expensive after deployment, when other people may already be using the app.</p></div>
+</section>
+<section class="lesson" id="section-2">
+<h2><span class="num">3.</span> Plan: the one-page spec</h2>
+<div class="kicker">Define behaviour before writing code</div><p class="lead">The project begins with a folder and a SPEC.md file. The specification describes the product, users, screens, AI behaviour, rules, failure cases and definition of done. It also establishes the browser-to-server-to-model architecture.</p>
+<div class="grid"><div class="tile"><h3>Screens</h3><p>Setup: topic and difficulty. Interview: chat and question status. Report: score, verdict, strengths and improvement lists.</p></div><div class="tile"><h3>AI behaviour</h3><p>Start with a question, respond to each answer, probe or move on, and finish with a structured JSON report.</p></div><div class="tile"><h3>Input and limits</h3><p>Topic length is 1–80 characters; difficulty is Easy, Medium or Hard; an interview has at most six questions, enforced by the server.</p></div><div class="tile"><h3>Security</h3><p>The API key never reaches the browser or repository. User and model text is displayed as text, never HTML.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>The definition of done is testable: a full interview works in the browser from setup to report, and each guard behaves as specified.</p></div>
+</section>
+<section class="lesson" id="section-3">
+<h2><span class="num">4.</span> Mockups before code</h2>
+<div class="kicker">Settle the screens and flow visually</div><p class="lead">Create static mockups for the Setup, Interview and Report screens before implementing application logic. Mockups help identify missing states, confusing navigation and information hierarchy while changes are still inexpensive.</p>
+<div class="grid"><div class="tile"><h3>Setup</h3><p>A topic field and Easy, Medium or Hard difficulty choice.</p></div><div class="tile"><h3>Interview</h3><p>A chat-style conversation with a status line showing the question number.</p></div><div class="tile"><h3>Report</h3><p>A score out of 100, Pass or Fail verdict, strengths and things to improve.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>A mockup is a design checkpoint. Confirm that the user can understand the flow before spending time wiring up the backend.</p></div>
+</section>
+<section class="lesson" id="section-4">
+<h2><span class="num">5.</span> Frontend with fake data</h2>
+<div class="kicker">Make the screens work independently</div><p class="lead">Build the user-facing screens and interactions using fake data before connecting the real model. This separates UI problems from backend and model problems. The learner should be able to click through the intended journey and see the expected states.</p>
+<div class="grid"><div class="tile"><h3>Setup flow</h3><p>Collect the topic and difficulty and validate the input.</p></div><div class="tile"><h3>Interview flow</h3><p>Display a conversation, answer input and question progress.</p></div><div class="tile"><h3>Report flow</h3><p>Render the structured result in a readable summary.</p></div><div class="tile"><h3>Fake data</h3><p>Use predictable sample responses so the UI can be tested without a live model call.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>If the frontend flow is not clear with fake data, adding a model will make debugging harder rather than solve the design problem.</p></div>
+</section>
+<section class="lesson" id="section-5">
+<h2><span class="num">6.</span> Backend: build it, then break it four times</h2>
+<div class="kicker">Make the server own rules and model calls</div><p class="lead">The backend is built with Python and FastAPI and calls the language model. The browser sends requests to the server; the server holds the API key, applies interview limits and handles unreliable model output. The class deliberately exercises failure cases and adds guards one at a time.</p>
+<div class="grid"><div class="tile"><h3>Browser → server → model</h3><p>The browser never calls the model directly. The FastAPI server makes the model request and keeps the secret key.</p></div><div class="tile"><h3>Invalid JSON</h3><p>The model may return a report wrapped in extra text or otherwise fail to produce valid JSON; the backend must validate and handle it.</p></div><div class="tile"><h3>Interview does not end</h3><p>The server enforces the maximum of six questions rather than trusting the model to stop.</p></div><div class="tile"><h3>Model service busy</h3><p>Rate limits or temporary unavailability should produce a controlled response rather than an unhandled crash.</p></div><div class="tile"><h3>Restart and session state</h3><p>A server restart can affect in-progress session state; the class explores what is retained and what is lost.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>Model output is untrusted input. Parse and validate it before using it as application data, and keep critical limits on the server.</p></div>
+</section>
+<section class="lesson" id="section-6">
+<h2><span class="num">7.</span> Connect it and run the security check</h2>
+<div class="kicker">Integrate without exposing secrets</div><p class="lead">Once the frontend and backend work independently, connect them and test the full journey. The API key belongs on the server, not in browser code or a committed file. User input and model output must be handled safely, and the server should enforce the rules defined in the spec.</p>
+<div class="grid"><div class="tile"><h3>API connection</h3><p>The browser sends requests to the FastAPI backend and displays its responses.</p></div><div class="tile"><h3>Secrets</h3><p>Keep the model key in server-side environment configuration, not in frontend JavaScript or the repository.</p></div><div class="tile"><h3>Text handling</h3><p>Render user and model content as text rather than interpreting it as HTML.</p></div><div class="tile"><h3>Guard checks</h3><p>Test invalid input, invalid model output, question limits and service failures.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>A key hidden in frontend code is not secret. Anything delivered to the browser can be inspected by the user.</p></div>
+</section>
+<section class="lesson" id="section-7">
+<h2><span class="num">8.</span> Put it on the internet</h2>
+<div class="kicker">Deploy and verify the public application</div><p class="lead">The class deploys the application using Render. Configure the service&#x27;s build and start commands, set the required environment variables in the service settings, deploy and test the public URL. The model configuration shown in the class uses the Groq-compatible endpoint and model settings.</p>
+<div class="grid"><div class="tile"><h3>Start command</h3><p>The class uses Uvicorn to run the FastAPI application and binds it to the host and port supplied by the deployment environment.</p></div><div class="tile"><h3>Environment</h3><p>Configure LLM_MODE, LLM_API_KEY, LLM_BASE_URL and LLM_MODEL in the service settings.</p></div><div class="tile"><h3>Deploy</h3><p>Wait for the service to build and start, then open the public URL.</p></div><div class="tile"><h3>Verify</h3><p>Test the full setup-to-report flow from a separate browser session or device.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>A successful deployment log is not enough. The application must work through its public URL, including its backend and model call.</p></div>
+</section>
+<section class="lesson" id="section-8">
+<h2><span class="num">9.</span> Capstone briefs and rubric</h2>
+<div class="kicker">Apply the same process to a new AI app</div><p class="lead">The final section introduces capstone briefs and the rubric used to assess the work. The project should be understandable, testable and safe. Reuse the six-stage process and the three habits from Class 11: write the spec, checkpoint before changes, and review with tests.</p>
+<div class="grid"><div class="tile"><h3>Scope</h3><p>Choose a clear product goal and define what is included.</p></div><div class="tile"><h3>Evidence</h3><p>Show that the main flow works and that important failure cases have been tested.</p></div><div class="tile"><h3>Engineering quality</h3><p>Keep secrets server-side, validate inputs and outputs, and make changes in small recoverable steps.</p></div></div>
+<div class="callout"><strong>Keep in mind</strong><p>A capstone is not just a demo that works once. It should have a clear spec, a tested user journey and deliberate handling of failure and security.</p></div>
+</section>
+<section class="lesson" id="key-terms">
+ <h2><span class="num">✦</span> Key terms</h2>
+ <p>Use these terms as a quick reference while reading and during the class.</p>
+ <div class="terms"><div class="term"><b>SPEC.md</b><span>The one-page written requirements document for the application.</span></div><div class="term"><b>Mockup</b><span>A static visual design used to settle screen layout and user flow before implementation.</span></div><div class="term"><b>FastAPI</b><span>The Python framework used in the class to build the backend API.</span></div><div class="term"><b>Environment variable</b><span>A server-side configuration value used for settings and secrets.</span></div><div class="term"><b>JSON</b><span>A structured data format used for the model&#x27;s final interview report.</span></div><div class="term"><b>Guard</b><span>Backend logic that validates or limits behaviour when inputs or services fail.</span></div><div class="term"><b>Deployment</b><span>Making the application available through a hosted public URL.</span></div></div>
+</section>
+<section class="lesson" id="check-yourself">
+ <h2><span class="num">✓</span> Check yourself</h2>
+ <p>Try answering each question before opening the explanation.</p>
+ <details><summary>What are the six stages of the capstone?</summary><p>Plan, mockups, frontend, backend, connect and deploy.</p></details><details><summary>Why should the browser not call the model directly?</summary><p>The browser would expose the API key; the server must hold the key and enforce rules.</p></details><details><summary>Who enforces the six-question interview limit?</summary><p>The backend server, not the model prompt alone.</p></details><details><summary>What should happen when the model returns invalid JSON or is temporarily unavailable?</summary><p>The backend should validate output and return a controlled failure response rather than crash or trust malformed data.</p></details>
+</section>
+<div class="footer">End of Class 12 pre-read · Review the key terms and questions before class.</div>
+</main>
+<script>
+const sections=[...document.querySelectorAll('main section.lesson')];
+const links=[...document.querySelectorAll('nav a')];
+const fill=document.getElementById('progressFill'), label=document.getElementById('progressLabel');
+function updateProgress(){
+ const max=document.documentElement.scrollHeight-innerHeight;
+ const pct=max>0?Math.min(100,Math.round(scrollY/max*100)):100;
+ fill.style.width=pct+'%';label.textContent=pct+'% read';
+}
+window.addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}});
+},{rootMargin:'-22% 0px -65% 0px'});
+sections.forEach(s=>observer.observe(s));
+</script>
+</body></html>
